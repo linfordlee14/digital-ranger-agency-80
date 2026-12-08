@@ -6,9 +6,9 @@ import {
   Check,
   Cloud,
   Database,
+  ExternalLink,
   Globe2,
   ImageIcon,
-  MapPinned,
   MessageCircle,
   Search,
   Server,
@@ -77,6 +77,29 @@ const stack = [
   { description: "Hosting and delivery for the live application.", icon: Cloud, title: "Railway" },
 ];
 
+const results = [
+  {
+    description: "Vendors marked as verified in the operations dashboard, not all registered users.",
+    label: "Verified vendors",
+    value: "210",
+  },
+  {
+    description: "Listings shown as live in the selected dashboard view.",
+    label: "Live listings",
+    value: "1,389",
+  },
+  {
+    description: "Recorded contact actions. This is not a count of completed sales.",
+    label: "Contact actions",
+    value: "74",
+  },
+  {
+    description: "Searches where no matching listing was shown.",
+    label: "Zero-result searches",
+    value: "141",
+  },
+];
+
 function ArtworkCaption({ children, href }: { children: React.ReactNode; href: string }) {
   return (
     <figcaption className="border-t border-border px-5 py-3 text-xs leading-5 text-muted-foreground sm:px-6">
@@ -111,6 +134,10 @@ export default function MyFitaCaseStudyPage() {
                 <ButtonLink href="/assessment?source=case-study-myfita" size="large">
                   Book an Automation Audit
                   <ArrowRight aria-hidden="true" className="size-4" />
+                </ButtonLink>
+                <ButtonLink aria-label="Visit the live MyFita platform (opens in a new tab)" href="https://myfita.com" rel="noopener noreferrer" size="large" target="_blank" variant="secondary">
+                  Visit the Live Platform
+                  <ExternalLink aria-hidden="true" className="size-4" />
                 </ButtonLink>
                 <ButtonLink href="https://wa.me/27613960466" rel="noopener noreferrer" size="large" target="_blank" variant="secondary">
                   <MessageCircle aria-hidden="true" className="size-4" />
@@ -338,36 +365,23 @@ export default function MyFitaCaseStudyPage() {
       <Section aria-labelledby="results-heading">
         <Container>
           <SectionHeading
-            description="MyFita is live and in use. The page intentionally separates that verified status from outcomes that still need approved evidence."
+            description="All-time operational figures from the MyFita dashboard. They show marketplace availability and activity, not completed sales or revenue."
             eyebrow="Results"
             id="results-heading"
-            title="Live now, with evidence still to add responsibly."
+            title="Live marketplace activity, recorded over time."
           />
-          <div className="mt-10 grid gap-4 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
-            <Card className="h-full border-brand-blue/35 bg-primary/5 shadow-none">
-              <CardHeader>
-                <div className="flex size-10 items-center justify-center rounded-lg bg-primary/10">
-                  <MapPinned aria-hidden="true" className="size-5 text-brand-blue" />
-                </div>
-                <CardTitle className="mt-4">MyFita is live and in use.</CardTitle>
-                <CardDescription>The public marketplace, listing detail pages, vendor profiles, and direct contact options were inspected on the live site.</CardDescription>
-              </CardHeader>
-            </Card>
-            <div className="grid gap-4 sm:grid-cols-3">
-              {[
-                "[TODO: Add verified number of active vendors.]",
-                "[TODO: Add verified number of marketplace listings.]",
-                "[TODO: Add an approved qualitative outcome or customer testimonial.]",
-              ].map((item) => (
-                <Card className="h-full shadow-none" key={item}>
-                  <CardHeader>
-                    <Badge variant="warning">TODO</Badge>
-                    <CardDescription className="mt-4 text-foreground">{item}</CardDescription>
-                  </CardHeader>
-                </Card>
-              ))}
-            </div>
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            {results.map((result) => (
+              <Card className="h-full border-brand-blue/25 bg-card shadow-none" key={result.label}>
+                <CardHeader>
+                  <p className="font-display text-4xl font-semibold leading-none tracking-[-0.035em] text-brand-blue sm:text-5xl">{result.value}</p>
+                  <CardTitle className="mt-5">{result.label}</CardTitle>
+                  <CardDescription className="mt-3">{result.description}</CardDescription>
+                </CardHeader>
+              </Card>
+            ))}
           </div>
+          <SmallText className="mt-6">All-time figures from the MyFita operations dashboard.</SmallText>
         </Container>
       </Section>
 
