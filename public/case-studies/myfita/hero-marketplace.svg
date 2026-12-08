@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">MyFita marketplace discovery interface</title>
+  <desc id="desc">An illustrative case-study composition, recreated from public MyFita interface references. It shows a desktop parts-search experience and anonymised listing cards.</desc>
+  <defs>
+    <linearGradient id="hero-bg" x1="126" y1="74" x2="1472" y2="820" gradientUnits="userSpaceOnUse"><stop stop-color="#0B2949"/><stop offset="1" stop-color="#06192F"/></linearGradient>
+    <linearGradient id="hero-panel" x1="760" y1="152" x2="1392" y2="730" gradientUnits="userSpaceOnUse"><stop stop-color="#153A60"/><stop offset="1" stop-color="#0B2747"/></linearGradient>
+    <linearGradient id="hero-orange" x1="1204" y1="333" x2="1370" y2="479" gradientUnits="userSpaceOnUse"><stop stop-color="#FF8E25"/><stop offset="1" stop-color="#FF6500"/></linearGradient>
+    <filter id="hero-shadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="30" stdDeviation="32" flood-color="#020B15" flood-opacity=".34"/></filter>
+    <filter id="soft-shadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#06192F" flood-opacity=".2"/></filter>
+    <pattern id="dot-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9EB9D4" fill-opacity=".13"/></pattern>
+  </defs>
+  <rect width="1600" height="900" rx="38" fill="url(#hero-bg)"/>
+  <rect width="1600" height="900" rx="38" fill="url(#dot-grid)"/>
+  <circle cx="1394" cy="178" r="308" stroke="#FF6B00" stroke-opacity=".17" stroke-width="68"/>
+  <circle cx="1394" cy="178" r="198" stroke="#9FB9D3" stroke-opacity=".12" stroke-width="2"/>
+  <circle cx="108" cy="822" r="190" stroke="#9FB9D3" stroke-opacity=".1" stroke-width="2"/>
+  <path d="M86 694C220 622 315 665 400 746" stroke="#FF6B00" stroke-opacity=".42" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 14"/>
+  <g>
+    <rect x="86" y="86" width="275" height="42" rx="21" fill="#173C63" stroke="#527493"/>
+    <circle cx="112" cy="107" r="9" stroke="#FF790F" stroke-width="4"/>
+    <circle cx="112" cy="107" r="3" fill="#FF790F"/>
+    <text x="134" y="113" fill="#DCE9F6" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">MYFITA · MARKETPLACE</text>
+    <text x="86" y="210" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="63" font-weight="700" letter-spacing="-3">Find the part.</text>
+    <text x="86" y="279" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="63" font-weight="700" letter-spacing="-3">See the context.</text>
+    <text x="89" y="333" fill="#FF8D35" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.4">CONNECT · FIND · DRIVE</text>
+    <text x="86" y="389" fill="#B4C9DD" font-family="Arial, sans-serif" font-size="22">A public marketplace for discovering vehicle parts</text>
+    <text x="86" y="421" fill="#B4C9DD" font-family="Arial, sans-serif" font-size="22">and connecting directly with verified vendors.</text>
+    <g transform="translate(86 476)">
+      <rect width="210" height="56" rx="16" fill="#FF6B00"/>
+      <text x="28" y="35" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="700">Browse parts</text>
+      <path d="M165 28h20m-9-9 9 9-9 9" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(86 589)">
+      <circle cx="12" cy="12" r="11" stroke="#FF790F" stroke-width="2"/>
+      <path d="m7 12 4 4 7-8" stroke="#FF790F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="35" y="17" fill="#D7E5F2" font-family="Arial, sans-serif" font-size="15" font-weight="700">Verified vendor profiles</text>
+    </g>
+    <g transform="translate(86 630)">
+      <path d="M5 2h11l4 5v13H5z" stroke="#FF790F" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M9 13h7" stroke="#FF790F" stroke-width="2" stroke-linecap="round"/>
+      <text x="35" y="17" fill="#D7E5F2" font-family="Arial, sans-serif" font-size="15" font-weight="700">Direct seller contact</text>
+    </g>
+  </g>
+  <g filter="url(#hero-shadow)">
+    <rect x="694" y="108" width="820" height="664" rx="30" fill="url(#hero-panel)" stroke="#396084" stroke-width="2"/>
+    <rect x="694" y="108" width="820" height="62" rx="30" fill="#102E4E"/>
+    <path d="M694 139h820" stroke="#3C5E7E"/>
+    <circle cx="735" cy="139" r="7" fill="#FF6B00"/><circle cx="759" cy="139" r="7" fill="#DCE8F5" fill-opacity=".45"/><circle cx="783" cy="139" r="7" fill="#DCE8F5" fill-opacity=".45"/>
+    <g transform="translate(833 122)">
+      <circle cx="17" cy="17" r="14" stroke="white" stroke-width="5"/><circle cx="17" cy="17" r="5" fill="#FF6B00"/><path d="m28 28 10 10" stroke="white" stroke-width="5" stroke-linecap="round"/>
+      <text x="48" y="24" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="700">My<tspan fill="#FF790F">Fita</tspan></text>
+    </g>
+    <text x="752" y="219" fill="#FF9E54" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">START YOUR SEARCH</text>
+    <rect x="752" y="242" width="704" height="66" rx="17" fill="#F8FAFD"/>
+    <text x="780" y="283" fill="#8498AD" font-family="Arial, sans-serif" font-size="18">Search parts, part numbers, or vehicles...</text>
+    <path d="M1397 265a13 13 0 1 0 0 26 13 13 0 0 0 0-26Zm10 23 11 11" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <rect x="1362" y="242" width="94" height="66" rx="17" fill="url(#hero-orange)"/>
+    <path d="M1398 265a13 13 0 1 0 0 26 13 13 0 0 0 0-26Zm10 23 11 11" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="Arial, sans-serif" font-size="15" font-weight="700">
+      <rect x="752" y="325" width="210" height="53" rx="13" fill="#224A73" stroke="#42698D"/>
+      <text x="775" y="358" fill="#FFFFFF">Vehicle Make</text><path d="m925 347 7 7 7-7" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="977" y="325" width="210" height="53" rx="13" fill="#173A60" stroke="#365D82"/>
+      <text x="1000" y="358" fill="#839CB7">Model</text><path d="m1150 347 7 7 7-7" stroke="#839CB7" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="1202" y="325" width="254" height="53" rx="13" fill="#224A73" stroke="#42698D"/>
+      <text x="1225" y="358" fill="#FFFFFF">Year</text><path d="m1419 347 7 7 7-7" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <text x="752" y="415" fill="#A9BED3" font-family="Arial, sans-serif" font-size="14">Add the make, model, and year when you know them to narrow your results.</text>
+    <g filter="url(#soft-shadow)">
+      <rect x="752" y="454" width="326" height="260" rx="18" fill="#F7FAFD"/>
+      <rect x="752" y="454" width="326" height="150" rx="18" fill="#E5EDF4"/>
+      <path d="M878 492l25 14v29l-25 14-25-14v-29l25-14Z" stroke="#FF6B00" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M853 506l25 14 25-14M878 520v29" stroke="#FF6B00" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="771" y="472" width="52" height="25" rx="12" fill="#DCF5E5"/><text x="784" y="489" fill="#168844" font-family="Arial, sans-serif" font-size="11" font-weight="700">OEM</text>
+      <text x="772" y="642" fill="#FF6B00" font-family="Arial, sans-serif" font-size="24" font-weight="700">GH₵ —</text>
+      <text x="772" y="674" fill="#102C4B" font-family="Arial, sans-serif" font-size="17" font-weight="700">Engine component</text>
+      <text x="772" y="700" fill="#68809A" font-family="Arial, sans-serif" font-size="13">Verified vendor · Greater Accra</text>
+    </g>
+    <g filter="url(#soft-shadow)">
+      <rect x="1100" y="454" width="326" height="260" rx="18" fill="#F7FAFD"/>
+      <rect x="1100" y="454" width="326" height="150" rx="18" fill="#E5EDF4"/>
+      <circle cx="1263" cy="529" r="45" stroke="#FF6B00" stroke-width="8"/><circle cx="1263" cy="529" r="18" stroke="#FF6B00" stroke-width="7"/>
+      <rect x="1119" y="472" width="63" height="25" rx="12" fill="#FFF0E7"/><text x="1131" y="489" fill="#CF530C" font-family="Arial, sans-serif" font-size="11" font-weight="700">USED</text>
+      <text x="1120" y="642" fill="#FF6B00" font-family="Arial, sans-serif" font-size="24" font-weight="700">GH₵ —</text>
+      <text x="1120" y="674" fill="#102C4B" font-family="Arial, sans-serif" font-size="17" font-weight="700">Wheel hub assembly</text>
+      <text x="1120" y="700" fill="#68809A" font-family="Arial, sans-serif" font-size="13">Part details · Seller context</text>
+    </g>
+  </g>
+  <text x="86" y="822" fill="#7E9BB7" font-family="Arial, sans-serif" font-size="14" letter-spacing="1.5">ILLUSTRATIVE INTERFACE COMPOSITION · BASED ON PUBLIC MYFITA SCREENS</text>
+</svg>

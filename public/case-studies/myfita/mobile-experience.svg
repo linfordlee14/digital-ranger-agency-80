@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">MyFita mobile marketplace experience</title>
+  <desc id="desc">An illustrative composition of three responsive MyFita mobile screens recreated from public mobile screenshots: home search, marketplace results, and a listing detail page.</desc>
+  <defs>
+    <linearGradient id="me-bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#E9F0F7"/><stop offset=".52" stop-color="#F8FAFD"/><stop offset="1" stop-color="#E4EDF5"/></linearGradient>
+    <linearGradient id="me-hero" x1="217" y1="154" x2="535" y2="754" gradientUnits="userSpaceOnUse"><stop stop-color="#123A60"/><stop offset="1" stop-color="#071B33"/></linearGradient>
+    <filter id="me-shadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="24" stdDeviation="25" flood-color="#102C4B" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="1600" height="900" rx="36" fill="url(#me-bg)"/>
+  <circle cx="1468" cy="128" r="170" stroke="#FF790F" stroke-opacity=".2" stroke-width="44"/><circle cx="102" cy="804" r="153" stroke="#0B2949" stroke-opacity=".08" stroke-width="2"/>
+  <text x="94" y="105" fill="#FF6B00" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">RESPONSIVE MARKETPLACE</text>
+  <text x="94" y="158" fill="#102C4B" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.5">Designed for parts discovery on the move.</text>
+  <text x="94" y="198" fill="#617A93" font-family="Arial, sans-serif" font-size="18">Public mobile interface patterns, faithfully recreated from the inspected screens.</text>
+  <g filter="url(#me-shadow)">
+    <g transform="translate(162 243)">
+      <rect width="342" height="566" rx="39" fill="#0B2949"/>
+      <rect x="11" y="11" width="320" height="544" rx="31" fill="url(#me-hero)"/>
+      <rect x="122" y="22" width="98" height="19" rx="9" fill="#061527"/>
+      <circle cx="50" cy="72" r="12" stroke="white" stroke-width="4"/><circle cx="50" cy="72" r="4" fill="#FF6B00"/><path d="m59 81 7 7" stroke="white" stroke-width="4" stroke-linecap="round"/>
+      <text x="75" y="79" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">My<tspan fill="#FF790F">Fita</tspan></text>
+      <text x="31" y="135" fill="#DCE9F6" font-family="Arial, sans-serif" font-size="12" font-weight="700">GHANA'S AUTO PARTS MARKETPLACE</text>
+      <text x="31" y="194" fill="white" font-family="Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1.8">Find the right</text><text x="31" y="233" fill="white" font-family="Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1.8">car part.</text>
+      <text x="31" y="271" fill="#FF9E54" font-family="Arial, sans-serif" font-size="16" font-weight="700">Connect. Find. Drive.</text>
+      <rect x="29" y="304" width="284" height="168" rx="22" fill="#0A2542" stroke="#3A5B7B" stroke-width="2"/>
+      <text x="48" y="333" fill="#FF9E54" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">START YOUR SEARCH</text>
+      <rect x="47" y="351" width="248" height="43" rx="12" fill="white"/><text x="62" y="378" fill="#91A1B3" font-family="Arial, sans-serif" font-size="13">Search parts...</text><rect x="252" y="351" width="43" height="43" rx="12" fill="#FF6B00"/>
+      <rect x="47" y="407" width="248" height="42" rx="12" fill="#1B4268"/><text x="62" y="433" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="700">Vehicle Make</text><path d="m268 422 7 7 7-7" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <rect x="11" y="499" width="320" height="56" rx="0 0 31 31" fill="white"/><path d="M107 523h17v16h-17zM110 523v-6l5-4 5 4v6" stroke="#FF6B00" stroke-width="2" stroke-linejoin="round"/><text x="101" y="546" fill="#FF6B00" font-family="Arial, sans-serif" font-size="11" font-weight="700">Home</text><path d="M231 519c-5 0-8 4-8 8 0 8 9 16 17 20 8-4 17-12 17-20 0-4-3-8-8-8" stroke="#60758D" stroke-width="2" fill="none"/><text x="224" y="546" fill="#60758D" font-family="Arial, sans-serif" font-size="11" font-weight="700">Log in</text>
+    </g>
+    <g transform="translate(630 243)">
+      <rect width="342" height="566" rx="39" fill="#0B2949"/>
+      <rect x="11" y="11" width="320" height="544" rx="31" fill="#F3F7FB"/>
+      <rect x="122" y="22" width="98" height="19" rx="9" fill="#0B2949"/>
+      <rect x="11" y="52" width="320" height="56" rx="31 31 0 0" fill="#0B2949"/><path d="M39 80h24m-12-12-12 12 12 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="82" y="86" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="700">Search Results</text>
+      <rect x="31" y="130" width="280" height="47" rx="14" fill="white" stroke="#D7E3EF" stroke-width="2"/><text x="49" y="160" fill="#93A3B5" font-family="Arial, sans-serif" font-size="13">Search parts, vehicles...</text><rect x="266" y="130" width="45" height="47" rx="14" fill="#FF6B00"/>
+      <text x="31" y="218" fill="#102C4B" font-family="Arial, sans-serif" font-size="16" font-weight="700">Parts matching your criteria</text>
+      <rect x="205" y="236" width="106" height="43" rx="14" fill="white" stroke="#D7E3EF" stroke-width="2"/><text x="239" y="263" fill="#102C4B" font-family="Arial, sans-serif" font-size="13" font-weight="700">Filters</text>
+      <rect x="31" y="300" width="280" height="177" rx="20" fill="white" stroke="#D7E3EF" stroke-width="2"/><rect x="31" y="300" width="280" height="94" rx="20" fill="#EAF1F7"/><rect x="48" y="316" width="48" height="23" rx="11" fill="#DDF5E7"/><text x="59" y="332" fill="#168844" font-family="Arial, sans-serif" font-size="10" font-weight="700">OEM</text><path d="M171 325l23 13v26l-23 13-23-13v-26l23-13Z" stroke="#FF6B00" stroke-width="4"/><text x="49" y="423" fill="#FF6B00" font-family="Arial, sans-serif" font-size="22" font-weight="700">GH₵ —</text><text x="49" y="454" fill="#102C4B" font-family="Arial, sans-serif" font-size="16" font-weight="700">Engine component</text>
+      <rect x="11" y="499" width="320" height="56" rx="0 0 31 31" fill="white"/><text x="101" y="536" fill="#60758D" font-family="Arial, sans-serif" font-size="11" font-weight="700">Home</text><text x="225" y="536" fill="#FF6B00" font-family="Arial, sans-serif" font-size="11" font-weight="700">Log in</text>
+    </g>
+    <g transform="translate(1098 243)">
+      <rect width="342" height="566" rx="39" fill="#0B2949"/>
+      <rect x="11" y="11" width="320" height="544" rx="31" fill="#F3F7FB"/>
+      <rect x="122" y="22" width="98" height="19" rx="9" fill="#0B2949"/>
+      <rect x="11" y="52" width="320" height="56" rx="31 31 0 0" fill="#0B2949"/><path d="M39 80h24m-12-12-12 12 12 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="82" y="86" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="700">Part detail</text>
+      <rect x="31" y="130" width="280" height="165" rx="20" fill="white" stroke="#D7E3EF" stroke-width="2"/><path d="M171 156l39 23v45l-39 23-39-23v-45l39-23Z" stroke="#FF6B00" stroke-width="6"/><path d="m132 179 39 23 39-23M171 202v45" stroke="#FF6B00" stroke-width="4"/>
+      <text x="31" y="335" fill="#102C4B" font-family="Arial, sans-serif" font-size="25" font-weight="700">Part listing</text><text x="31" y="374" fill="#FF6B00" font-family="Arial, sans-serif" font-size="29" font-weight="700">GH₵ —</text>
+      <rect x="31" y="402" width="280" height="87" rx="18" fill="white" stroke="#D7E3EF" stroke-width="2"/><text x="50" y="433" fill="#102C4B" font-family="Arial, sans-serif" font-size="15" font-weight="700">Product specifications</text><text x="50" y="463" fill="#667E96" font-family="Arial, sans-serif" font-size="12">Condition · vehicle · category</text>
+      <rect x="31" y="503" width="280" height="40" rx="14" fill="#FF6B00"/><text x="111" y="529" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="700">Get Directions</text>
+    </g>
+  </g>
+  <text x="94" y="856" fill="#71889F" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.4">ILLUSTRATIVE MOBILE INTERFACE COMPOSITIONS · PUBLIC SCREENS RECREATED WITH ANONYMISED CONTENT</text>
+</svg>
